@@ -30,7 +30,7 @@
     "colors": "1.4.0",
     "commander": "15.0.0",
     "content-type": "1.0.5",
-    "cross-spawn": "7.0.6",
+    "cross-spawn": "7.1.2",
     "default-browser-id": "5.0.1",
     "default-browser": "5.5.0",
     "define-lazy-prop": "3.0.0",
